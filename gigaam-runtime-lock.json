@@ -1,0 +1,307 @@
+[
+  {
+    "name": "certifi",
+    "version": "2025.11.12",
+    "file": "wheelhouse/gigaam/certifi-2025.11.12-py3-none-any.whl",
+    "size": 159438,
+    "sha256": "97de8790030bbd5c2d96b7ec782fc2f7820ef8dba6db909ccf95449f2d062d4b",
+    "url": "https://files.pythonhosted.org/packages/70/7d/9bc192684cea499815ff478dfcdc13835ddf401365057044fb721ec6bddb/certifi-2025.11.12-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "cffi",
+    "version": "2.0.0",
+    "file": "wheelhouse/gigaam/cffi-2.0.0-cp310-cp310-win_amd64.whl",
+    "size": 182790,
+    "sha256": "b18a3ed7d5b3bd8d9ef7a8cb226502c6bf8308df1525e1cc676c3680e7176739",
+    "url": "https://files.pythonhosted.org/packages/33/fa/072dd15ae27fbb4e06b437eb6e944e75b068deb09e2a2826039e49ee2045/cffi-2.0.0-cp310-cp310-win_amd64.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.4.4",
+    "file": "wheelhouse/gigaam/charset_normalizer-3.4.4-cp310-cp310-win_amd64.whl",
+    "size": 107198,
+    "sha256": "a61900df84c667873b292c3de315a786dd8dac506704dea57bc957bd31e22c7d",
+    "url": "https://files.pythonhosted.org/packages/eb/66/e396e8a408843337d7315bab30dbf106c38966f1819f123257f5520f8a96/charset_normalizer-3.4.4-cp310-cp310-win_amd64.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6",
+    "file": "wheelhouse/gigaam/colorama-0.4.6-py2.py3-none-any.whl",
+    "size": 25335,
+    "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+    "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "filelock",
+    "version": "3.20.0",
+    "file": "wheelhouse/gigaam/filelock-3.20.0-py3-none-any.whl",
+    "size": 16054,
+    "sha256": "339b4732ffda5cd79b13f4e2711a31b0365ce445d95d243bb996273d072546a2",
+    "url": "https://files.pythonhosted.org/packages/76/91/7216b27286936c16f5b4d0c530087e4a54eead683e6b0b73dd0c64844af6/filelock-3.20.0-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "fsspec",
+    "version": "2025.10.0",
+    "file": "wheelhouse/gigaam/fsspec-2025.10.0-py3-none-any.whl",
+    "size": 200966,
+    "sha256": "7c7712353ae7d875407f97715f0e1ffcc21e33d5b24556cb1e090ae9409ec61d",
+    "url": "https://files.pythonhosted.org/packages/eb/02/a6b21098b1d5d6249b7c5ab69dde30108a71e4e819d4a9778f1de1d5b70d/fsspec-2025.10.0-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "huggingface-hub",
+    "version": "0.36.0",
+    "file": "wheelhouse/gigaam/huggingface_hub-0.36.0-py3-none-any.whl",
+    "size": 566094,
+    "sha256": "7bcc9ad17d5b3f07b57c78e79d527102d08313caa278a641993acddcb894548d",
+    "url": "https://files.pythonhosted.org/packages/cb/bd/1a875e0d592d447cbc02805fd3fe0f497714d6a2583f59d14fa9ebad96eb/huggingface_hub-0.36.0-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "idna",
+    "version": "3.11",
+    "file": "wheelhouse/gigaam/idna-3.11-py3-none-any.whl",
+    "size": 71008,
+    "sha256": "771a87f49d9defaf64091e6e6fe9c18d4833f140bd19464795bc32d966ca37ea",
+    "url": "https://files.pythonhosted.org/packages/0e/61/66938bbb5fc52dbdf84594873d5b51fb1f7c7794e9c0f5bd885f30bc507b/idna-3.11-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "Jinja2",
+    "version": "3.1.6",
+    "file": "wheelhouse/gigaam/jinja2-3.1.6-py3-none-any.whl",
+    "size": 134899,
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+    "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "MarkupSafe",
+    "version": "3.0.3",
+    "file": "wheelhouse/gigaam/markupsafe-3.0.3-cp310-cp310-win_amd64.whl",
+    "size": 15056,
+    "sha256": "c4ffb7ebf07cfe8931028e3e4c85f0357459a3f9f9490886198848f4fa002ec8",
+    "url": "https://files.pythonhosted.org/packages/d6/25/55dc3ab959917602c96985cb1253efaa4ff42f71194bddeb61eb7278b8be/markupsafe-3.0.3-cp310-cp310-win_amd64.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "mpmath",
+    "version": "1.3.0",
+    "file": "wheelhouse/gigaam/mpmath-1.3.0-py3-none-any.whl",
+    "size": 536198,
+    "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+    "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "networkx",
+    "version": "3.4.2",
+    "file": "wheelhouse/gigaam/networkx-3.4.2-py3-none-any.whl",
+    "size": 1723263,
+    "sha256": "df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f",
+    "url": "https://files.pythonhosted.org/packages/b9/54/dd730b32ea14ea797530a4479b2ed46a6fb250f682a9cfb997e968bf0261/networkx-3.4.2-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "numpy",
+    "version": "2.2.6",
+    "file": "wheelhouse/gigaam/numpy-2.2.6-cp310-cp310-win_amd64.whl",
+    "size": 12904620,
+    "sha256": "f0fd6321b839904e15c46e0d257fdd101dd7f530fe03fd6359c1ea63738703f3",
+    "url": "https://files.pythonhosted.org/packages/a3/dd/4b822569d6b96c39d1215dbae0582fd99954dcbcf0c1a13c61783feaca3f/numpy-2.2.6-cp310-cp310-win_amd64.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "omegaconf",
+    "version": "2.3.0",
+    "file": "wheelhouse/gigaam/omegaconf-2.3.0-py3-none-any.whl",
+    "size": 79500,
+    "sha256": "7b4df175cdb08ba400f45cae3bdcae7ba8365db4d165fc65fd04b050ab63b46b",
+    "url": "https://files.pythonhosted.org/packages/e3/94/1843518e420fa3ed6919835845df698c7e27e183cb997394e4a670973a65/omegaconf-2.3.0-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "packaging",
+    "version": "25.0",
+    "file": "wheelhouse/gigaam/packaging-25.0-py3-none-any.whl",
+    "size": 66469,
+    "sha256": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484",
+    "url": "https://files.pythonhosted.org/packages/20/12/38679034af332785aac8774540895e234f4d07f7545804097de4b666afd8/packaging-25.0-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "pycparser",
+    "version": "2.23",
+    "file": "wheelhouse/gigaam/pycparser-2.23-py3-none-any.whl",
+    "size": 118140,
+    "sha256": "e5c6e8d3fbad53479cab09ac03729e0a9faf2bee3db8208a550daf5af81a5934",
+    "url": "https://files.pythonhosted.org/packages/a0/e3/59cd50310fc9b59512193629e1984c1f95e5c8ae6e5d8c69532ccc65a7fe/pycparser-2.23-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.3",
+    "file": "wheelhouse/gigaam/pyyaml-6.0.3-cp310-cp310-win_amd64.whl",
+    "size": 158561,
+    "sha256": "bdb2c67c6c1390b63c6ff89f210c8fd09d9a1217a465701eac7316313c915e4c",
+    "url": "https://files.pythonhosted.org/packages/2a/fa/926c003379b19fca39dd4634818b00dec6c62d87faf628d1394e137354d4/pyyaml-6.0.3-cp310-cp310-win_amd64.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "regex",
+    "version": "2025.11.3",
+    "file": "wheelhouse/gigaam/regex-2025.11.3-cp310-cp310-win_amd64.whl",
+    "size": 277722,
+    "sha256": "ee3a83ce492074c35a74cc76cf8235d49e77b757193a5365ff86e3f2f93db9fd",
+    "url": "https://files.pythonhosted.org/packages/34/9d/e9e8493a85f3b1ddc4a5014465f5c2b78c3ea1cbf238dcfde78956378041/regex-2025.11.3-cp310-cp310-win_amd64.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "requests",
+    "version": "2.32.5",
+    "file": "wheelhouse/gigaam/requests-2.32.5-py3-none-any.whl",
+    "size": 64738,
+    "sha256": "2462f94637a34fd532264295e186976db0f5d453d1cdd31473c85a6a161affb6",
+    "url": "https://files.pythonhosted.org/packages/1e/db/4254e3eabe8020b458f1a747140d32277ec7a271daf1d235b70dc0b4e6e3/requests-2.32.5-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "safetensors",
+    "version": "0.6.2",
+    "file": "wheelhouse/gigaam/safetensors-0.6.2-cp38-abi3-win_amd64.whl",
+    "size": 320192,
+    "sha256": "c7b214870df923cbc1593c3faee16bec59ea462758699bd3fee399d00aac072c",
+    "url": "https://files.pythonhosted.org/packages/2c/c3/c0be1135726618dc1e28d181b8c442403d8dbb9e273fd791de2d4384bcdd/safetensors-0.6.2-cp38-abi3-win_amd64.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "sentencepiece",
+    "version": "0.2.1",
+    "file": "wheelhouse/gigaam/sentencepiece-0.2.1-cp310-cp310-win_amd64.whl",
+    "size": 1054613,
+    "sha256": "e52144670738b4b477fade6c2a9b6af71a8d0094514c9853ac9f6fc1fcfabae7",
+    "url": "https://files.pythonhosted.org/packages/6d/33/dc5b54042050d2dda4229c3ce1f862541c99966390b6aa20f54d520d2dc2/sentencepiece-0.2.1-cp310-cp310-win_amd64.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "soundfile",
+    "version": "0.13.1",
+    "file": "wheelhouse/gigaam/soundfile-0.13.1-py2.py3-none-win_amd64.whl",
+    "size": 1019162,
+    "sha256": "1e70a05a0626524a69e9f0f4dd2ec174b4e9567f4d8b6c11d38b5c289be36ee9",
+    "url": "https://files.pythonhosted.org/packages/14/e9/6b761de83277f2f02ded7e7ea6f07828ec78e4b229b80e4ca55dd205b9dc/soundfile-0.13.1-py2.py3-none-win_amd64.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "sympy",
+    "version": "1.14.0",
+    "file": "wheelhouse/gigaam/sympy-1.14.0-py3-none-any.whl",
+    "size": 6299353,
+    "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+    "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "tokenizers",
+    "version": "0.22.1",
+    "file": "wheelhouse/gigaam/tokenizers-0.22.1-cp39-abi3-win_amd64.whl",
+    "size": 2674684,
+    "sha256": "65fd6e3fb11ca1e78a6a93602490f134d1fdeb13bcef99389d5102ea318ed138",
+    "url": "https://files.pythonhosted.org/packages/b3/46/e33a8c93907b631a99377ef4c5f817ab453d0b34f93529421f42ff559671/tokenizers-0.22.1-cp39-abi3-win_amd64.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "tqdm",
+    "version": "4.67.1",
+    "file": "wheelhouse/gigaam/tqdm-4.67.1-py3-none-any.whl",
+    "size": 78540,
+    "sha256": "26445eca388f82e72884e0d580d5464cd801a3ea01e63e5601bdff9ba6a48de2",
+    "url": "https://files.pythonhosted.org/packages/d0/30/dc54f88dd4a2b5dc8a0279bdd7270e735851848b762aeb1c1184ed1f6b14/tqdm-4.67.1-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "transformers",
+    "version": "4.57.1",
+    "file": "wheelhouse/gigaam/transformers-4.57.1-py3-none-any.whl",
+    "size": 11990925,
+    "sha256": "b10d05da8fa67dc41644dbbf9bc45a44cb86ae33da6f9295f5fbf5b7890bd267",
+    "url": "https://files.pythonhosted.org/packages/71/d3/c16c3b3cf7655a67db1144da94b021c200ac1303f82428f2beef6c2e72bb/transformers-4.57.1-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "typing-extensions",
+    "version": "4.15.0",
+    "file": "wheelhouse/gigaam/typing_extensions-4.15.0-py3-none-any.whl",
+    "size": 44614,
+    "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+    "url": "https://files.pythonhosted.org/packages/18/67/36e9267722cc04a6b9f15c7f3441c2363321a3ea07da7ae0c0707beb2a9c/typing_extensions-4.15.0-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "urllib3",
+    "version": "2.5.0",
+    "file": "wheelhouse/gigaam/urllib3-2.5.0-py3-none-any.whl",
+    "size": 129795,
+    "sha256": "e6b01673c0fa6a13e374b50871808eb3bf7046c4b125b216f6bf1cc604cff0dc",
+    "url": "https://files.pythonhosted.org/packages/a7/c2/fe1e52489ae3122415c51f387e221dd0773709bad6c6cdaa599e8a2c5185/urllib3-2.5.0-py3-none-any.whl",
+    "origin": "official PyPI project release"
+  },
+  {
+    "name": "torch",
+    "version": "2.7.1+cu128",
+    "file": "wheelhouse/gigaam/torch-2.7.1+cu128-cp310-cp310-win_amd64.whl",
+    "size": 3273064440,
+    "sha256": "5174f02de8ca14df87c8e333c4c39cf3ce93a323c9d470d690301d110a053b3c",
+    "url": "https://download-r2.pytorch.org/whl/cu128/torch-2.7.1%2Bcu128-cp310-cp310-win_amd64.whl",
+    "origin": "official download.pytorch.org/cu128 index (download-r2.pytorch.org target)"
+  },
+  {
+    "name": "torchaudio",
+    "version": "2.7.1+cu128",
+    "file": "wheelhouse/gigaam/torchaudio-2.7.1+cu128-cp310-cp310-win_amd64.whl",
+    "size": 4653964,
+    "sha256": "b1e56a999a06a5deaebfb991dc676aaa60d98139907d99badbc6dca6456637ee",
+    "url": "https://download-r2.pytorch.org/whl/cu128/torchaudio-2.7.1%2Bcu128-cp310-cp310-win_amd64.whl",
+    "origin": "official download.pytorch.org/cu128 index (download-r2.pytorch.org target)"
+  },
+  {
+    "name": "av",
+    "version": "15.1.0",
+    "file": "wheelhouse/av-15.1.0-cp310-cp310-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/50/e6/381edf1779106dd31c9ef1ac9842f643af4465b8a87cbc278d3eaa76229a/av-15.1.0-cp310-cp310-win_amd64.whl",
+    "size": 31340369,
+    "sha256": "aa4bf12bdce20edc2a3b13a2776c474c5ab63e1817d53793714504476eeba82e"
+  },
+  {
+    "name": "wheel",
+    "version": "0.45.1",
+    "file": "wheelhouse/gigaam/wheel-0.45.1-py3-none-any.whl",
+    "size": 72494,
+    "sha256": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248",
+    "url": "https://files.pythonhosted.org/packages/0b/2c/87f3254fd8ffd29e4c02732eee68a83a1d3c346ae39bc6822dcbcb697f2b/wheel-0.45.1-py3-none-any.whl",
+    "origin": "official PyPI build tools; no native compilation"
+  },
+  {
+    "name": "setuptools",
+    "version": "80.9.0",
+    "file": "wheelhouse/gigaam/setuptools-80.9.0-py3-none-any.whl",
+    "size": 1201486,
+    "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922",
+    "url": "https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl",
+    "origin": "official PyPI build tools; no native compilation"
+  },
+  {
+    "name": "antlr4-python3-runtime",
+    "version": "4.9.3",
+    "file": "wheelhouse/gigaam/antlr4_python3_runtime-4.9.3-py3-none-any.whl",
+    "size": 144615,
+    "sha256": "815dd98f0ae9191076788662e065b7bf86a7e8c53dc241f4c1ac588197bae439",
+    "origin": "locally built pure Python wheel; evidence/gigaam-implementation/antlr-sdist-provenance.json",
+    "url": "https://files.pythonhosted.org/packages/3e/38/7859ff46355f76f8d19459005ca000b6e7012f2f1ca597746cbcd1fbfe5e/antlr4-python3-runtime-4.9.3.tar.gz"
+  }
+]

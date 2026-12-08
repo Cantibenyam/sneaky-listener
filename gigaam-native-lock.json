@@ -1,0 +1,26 @@
+[
+  {
+    "file": ".venv-gigaam/Lib/site-packages/torch/lib/c10_cuda.dll",
+    "size": 389120,
+    "sha256": "a9cb2ec8f0bab14e468654a7b50d1cb310cc414cb8a7989565dbb69e8f992f8c",
+    "wheel_sha256": "5174f02de8ca14df87c8e333c4c39cf3ce93a323c9d470d690301d110a053b3c"
+  },
+  {
+    "file": ".venv-gigaam/Lib/site-packages/torch/lib/cublas64_12.dll",
+    "size": 113712640,
+    "sha256": "0a60a7ecbf906f7f3842826fecaf412f1587ff6269729339245a1ec224364161",
+    "wheel_sha256": "5174f02de8ca14df87c8e333c4c39cf3ce93a323c9d470d690301d110a053b3c"
+  },
+  {
+    "file": ".venv-gigaam/Lib/site-packages/torch/lib/cudnn64_9.dll",
+    "size": 265760,
+    "sha256": "3568726e0b6255a88f8e3d0dd6536bba7e0e4d7f793a668e5d2165957fba5387",
+    "wheel_sha256": "5174f02de8ca14df87c8e333c4c39cf3ce93a323c9d470d690301d110a053b3c"
+  },
+  {
+    "file": ".venv-gigaam/Lib/site-packages/torch/lib/torch_cuda.dll",
+    "size": 1311574528,
+    "sha256": "b0943fd9d773d453c53f85fc07af5476ca9b4ce694ee70f94ee77f504dd8e988",
+    "wheel_sha256": "5174f02de8ca14df87c8e333c4c39cf3ce93a323c9d470d690301d110a053b3c"
+  }
+]

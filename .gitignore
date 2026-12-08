@@ -1,0 +1,23 @@
+# Source-only allowlist: keep recordings, Vault, evidence, personal docs,
+# environments, caches, model weights and downloaded binaries local.
+*
+!/.gitignore
+!/README.md
+!/*.py
+!/*.cmd
+!/*-lock.json
+!/requirements*.lock
+!/tests/
+!/tests/*.py
+!/examples/
+!/examples/обсуждение.txt
+!/licenses/
+!/licenses/**
+
+# Sole reviewed pure-Python build: required for an offline, hash-pinned install.
+# All other wheels/downloads stay ignored. BSD license under licenses/gigaam/.
+!/wheelhouse/
+/wheelhouse/*
+!/wheelhouse/gigaam/
+/wheelhouse/gigaam/*
+!/wheelhouse/gigaam/antlr4_python3_runtime-4.9.3-py3-none-any.whl

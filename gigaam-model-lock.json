@@ -1,0 +1,58 @@
+[
+  {
+    "file": "models/gigaam-v4/LICENSE",
+    "size": 1061,
+    "sha256": "d02ed0afc408cb4ed5eb34b233096ad8c3db8b6751cd9385276a6725dbf92925",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v4/resolve/180301a192bb45bc2b2ca122e0d4aab24ffe7a96/LICENSE",
+    "repo": "ai-sage/GigaAM-v4",
+    "revision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96"
+  },
+  {
+    "file": "models/gigaam-v4/README.md",
+    "size": 4912,
+    "sha256": "82328c1b731fe3456f3e9ddde830b87e675925ac1ddfb0fccc97af570166687e",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v4/resolve/180301a192bb45bc2b2ca122e0d4aab24ffe7a96/README.md",
+    "repo": "ai-sage/GigaAM-v4",
+    "revision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96"
+  },
+  {
+    "file": "models/gigaam-v4/config.json",
+    "size": 2826,
+    "sha256": "05bc09964ee47e29c1e926ef01d70978e3d686d102f1ca0324067bead88682ca",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v4/resolve/180301a192bb45bc2b2ca122e0d4aab24ffe7a96/config.json",
+    "repo": "ai-sage/GigaAM-v4",
+    "revision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96"
+  },
+  {
+    "file": "models/gigaam-v4/e2e_tokenizer.model",
+    "size": 14686,
+    "sha256": "f547bcb38e071694ef1ddb25d9d40c86b4ab88cd0b16ab9fd52f27dd52c48e39",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v4/resolve/180301a192bb45bc2b2ca122e0d4aab24ffe7a96/e2e_tokenizer.model",
+    "repo": "ai-sage/GigaAM-v4",
+    "revision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96"
+  },
+  {
+    "file": "models/gigaam-v4/model.safetensors",
+    "size": 486276070,
+    "sha256": "2c38690c38edbd9dfc2190f1a2dacdcfbea2a692078457fc145a6034c031840a",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v4/resolve/180301a192bb45bc2b2ca122e0d4aab24ffe7a96/model.safetensors",
+    "repo": "ai-sage/GigaAM-v4",
+    "revision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96"
+  },
+  {
+    "file": "models/gigaam-v4/modeling_gigaam.py",
+    "size": 177771,
+    "sha256": "dc0b2b56e98c55dddcce2ec6400ea8df3958883a700c153a869577bcf4f52db8",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v4/resolve/180301a192bb45bc2b2ca122e0d4aab24ffe7a96/modeling_gigaam.py",
+    "repo": "ai-sage/GigaAM-v4",
+    "revision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96"
+  },
+  {
+    "file": "models/gigaam-v4/raw_tokenizer.model",
+    "size": 15374,
+    "sha256": "dcbe2598d1b374065091832970593a06065d498a43fbb1787de73e180d0556bc",
+    "url": "https://huggingface.co/ai-sage/GigaAM-v4/resolve/180301a192bb45bc2b2ca122e0d4aab24ffe7a96/raw_tokenizer.model",
+    "repo": "ai-sage/GigaAM-v4",
+    "revision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cublas/bin/cublas64_12.dll",
+    "size": 100033536,
+    "sha256": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+    "wheel": "nvidia_cublas_cu12-12.4.5.8-py3-none-win_amd64.whl"
+  },
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cublas/bin/cublasLt64_12.dll",
+    "size": 473551360,
+    "sha256": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+    "wheel": "nvidia_cublas_cu12-12.4.5.8-py3-none-win_amd64.whl"
+  },
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cublas/bin/nvblas64_12.dll",
+    "size": 331776,
+    "sha256": "e42a77405e6e4b1cc661dcfcddead35ec62dcf59c6f9be1a3b5fab73d1f4c616",
+    "wheel": "nvidia_cublas_cu12-12.4.5.8-py3-none-win_amd64.whl"
+  },
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cudnn/bin/cudnn64_9.dll",
+    "size": 438840,
+    "sha256": "c07cc47f2fa4a566593c7af4aa7e57edf09a985a0fddd14cb8d6f456e252af05",
+    "wheel": "nvidia_cudnn_cu12-9.1.0.70-py3-none-win_amd64.whl"
+  },
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cudnn/bin/cudnn_adv64_9.dll",
+    "size": 241576488,
+    "sha256": "3527c9543bc464e083bbb29f0e49622bec968b5329cc9bb70ffadce2a4ca5fc6",
+    "wheel": "nvidia_cudnn_cu12-9.1.0.70-py3-none-win_amd64.whl"
+  },
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cudnn/bin/cudnn_cnn64_9.dll",
+    "size": 4019752,
+    "sha256": "5087e9a39bb599db48350e2fc88ca37a86e83f2944ff0183bc56f3f9cbde2972",
+    "wheel": "nvidia_cudnn_cu12-9.1.0.70-py3-none-win_amd64.whl"
+  },
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cudnn/bin/cudnn_engines_precompiled64_9.dll",
+    "size": 588910632,
+    "sha256": "680625354e9f2ac80d573cc94fc5190848198262557226edd482aaca4ccb9113",
+    "wheel": "nvidia_cudnn_cu12-9.1.0.70-py3-none-win_amd64.whl"
+  },
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cudnn/bin/cudnn_engines_runtime_compiled64_9.dll",
+    "size": 8235560,
+    "sha256": "d0e8c076508e21a5a7b3c2b3f577df74f7a767e95e35133e81bdd38bf8839d8a",
+    "wheel": "nvidia_cudnn_cu12-9.1.0.70-py3-none-win_amd64.whl"
+  },
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cudnn/bin/cudnn_graph64_9.dll",
+    "size": 2160680,
+    "sha256": "df730314816b59890db41428745c860b2be0112ed296892bbcc426296822aa54",
+    "wheel": "nvidia_cudnn_cu12-9.1.0.70-py3-none-win_amd64.whl"
+  },
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cudnn/bin/cudnn_heuristic64_9.dll",
+    "size": 85741608,
+    "sha256": "ee6d4831251387ab52a549df7ce7e5256272426eeef23a36d172ca8c725afba1",
+    "wheel": "nvidia_cudnn_cu12-9.1.0.70-py3-none-win_amd64.whl"
+  },
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cudnn/bin/cudnn_ops64_9.dll",
+    "size": 107721256,
+    "sha256": "e26d81b20ceda0fff0fce1b60f5c4a7c0b32650afa2ab49f0ea4496816bead5b",
+    "wheel": "nvidia_cudnn_cu12-9.1.0.70-py3-none-win_amd64.whl"
+  },
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cuda_nvrtc/bin/nvrtc-builtins64_124.dll",
+    "size": 5367808,
+    "sha256": "79888dba26c51475ea21fc7b47d2b9dd5b1ffaecc8e5ea22a49fa5f5a722eb43",
+    "wheel": "nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-win_amd64.whl"
+  },
+  {
+    "file": ".venv/Lib/site-packages/nvidia/cuda_nvrtc/bin/nvrtc64_120_0.dll",
+    "size": 44738048,
+    "sha256": "3aa3cd8aa10437e212760c0e1ed730807811ec3bc330216dbfde4b26211d2243",
+    "wheel": "nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-win_amd64.whl"
+  }
+]
